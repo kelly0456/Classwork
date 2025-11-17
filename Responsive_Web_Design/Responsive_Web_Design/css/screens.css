@@ -1,0 +1,437 @@
+@import url("https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap");
+
+
+body {
+    font-family: "Comic Neue", cursive;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+    width: 100%;
+}
+
+#page {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    padding: 0 15px;
+}
+
+
+h1,
+h2,
+h3,
+h4 {
+    margin: 0 0 1em 0;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 2.8em;
+}
+
+h2 {
+    font-size: 1.6em;
+    line-height: 1.2em;
+}
+
+h3 {
+    font-size: 1.3em;
+}
+
+h4 {
+    font-size: 1.1em;
+}
+
+p {
+    margin: 0 0 1em 0;
+}
+
+a {
+    color: #007eff;
+    text-decoration: none;
+}
+
+a:visited {
+    color: #65b1ff;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+a.btn {
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 6px 15px;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+a.btn:hover {
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+
+header {
+    height: 300px;
+    background: #cf0004 url("../images/banner_1200.jpg") no-repeat center bottom/cover;
+    position: relative;
+    text-align: center;
+}
+
+header a.logo {
+    position: absolute;
+    width: 160px;
+    height: 166px;
+    background: url("../images/logo.svg") no-repeat center / contain;
+    top: 15px;
+    left: 20px;
+    font-size: 55px;
+    text-align: center;
+}
+
+header a.logo span {
+    display: none;
+}
+
+header .hero {
+    position: absolute;
+    width: 40%;
+    top: 140px;
+    right: 5%;
+    color: #fff;
+}
+
+header .hero h2 {
+    margin-bottom: 15px;
+}
+
+
+section {
+    padding: 0 15px;
+}
+
+section::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+
+section.main {
+    margin: 20px 0 30px;
+}
+
+section.main aside {
+    width: 33.333%;
+    float: left;
+    text-align: center;
+}
+
+section.main .content {
+    margin: 15px;
+    padding-top: 85px;
+    background-position: center top;
+    background-size: 75px 75px;
+    background-repeat: no-repeat;
+}
+
+section.main .trending {
+    background-image: url("../images/icon_star.svg");
+}
+
+section.main .find-it {
+    background-image: url("../images/icon_marker.svg");
+}
+
+section.main .tools {
+    background-image: url("../images/icon_gear.svg");
+}
+
+
+section.atmosphere {
+    background-color: #cc6633;
+    padding: 30px;
+    color: #fff;
+    text-align: center;
+}
+
+
+section.how-to {
+    background-color: #eee9d9;
+    position: relative;
+    padding-bottom: 80px;
+}
+
+section.how-to aside {
+    width: 30%;
+    float: left;
+    margin-right: 3.333%;
+}
+
+section.how-to aside:last-child {
+    margin-right: 0;
+}
+
+section.how-to img {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+section.how-to a {
+    color: #ccc733;
+    font-weight: 700;
+}
+
+section.how-to blockquote {
+    width: 32%;
+    background: #fff;
+    position: absolute;
+    bottom: 0;
+    right: 4%;
+    padding: 20px;
+}
+
+section.how-to blockquote p.quote {
+    font-style: italic;
+    font-size: 1.2em;
+}
+
+section.how-to blockquote p.credit {
+    color: #777;
+    font-size: 0.9em;
+    padding-left: 20px;
+    position: relative;
+}
+
+section.how-to blockquote::before {
+    content: "“";
+    color: #b2bd55;
+    position: absolute;
+    top: 10px;
+    font-size: 5em;
+    font-family: serif;
+}
+
+section.how-to blockquote p.quote::after {
+    content: "”";
+}
+
+nav {
+    background-color: rgba(0, 0, 0, 0.65);
+    width: 101%;
+    padding-top: 50px;
+    right: 0%;
+    height: 100px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+nav>ul>li {
+    float: left;
+    position: relative;
+}
+
+nav a {
+    display: block;
+    color: #fff;
+    padding: 10px 20px;
+}
+
+nav ul li:hover {
+    background-color: #2b0306;
+}
+
+
+nav ul ul {
+    display: none;
+    background: #2b0306;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 150px;
+    z-index: 10;
+    text-align: center;
+}
+
+nav li:hover>ul {
+    display: block;
+    text-align: center;
+}
+
+
+
+footer {
+    font-size: 0.85em;
+    margin: 20px 0;
+    color: #999;
+    text-align: center;
+}
+
+footer a {
+    margin: 0 10px;
+    color: #777;
+}
+
+footer a:hover {
+    color: #000;
+}
+
+.bar {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+
+#main-nav-list {
+    text-align: center;
+}
+
+
+@media screen and (max-width: 1000px) {
+
+    header .hero {
+        width: 60%;
+        right: 5%;
+    }
+}
+
+@media screen and (max-width: 760px) {
+
+
+
+    nav {
+        height: auto;
+        padding-top: 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    nav>ul>li {
+        float: none;
+        text-align: center;
+        width: 100%;
+    }
+
+    nav a {
+        width: auto;
+    }
+
+    nav ul ul {
+        position: static;
+        min-width: 100%;
+    }
+
+    nav li:hover>ul {
+        display: block;
+    }
+
+
+    header {
+        height: auto;
+        padding: 100px 20px 40px;
+        background-size: cover;
+    }
+
+    header a.logo {
+        position: static;
+        margin: 0 auto 20px;
+        left: auto;
+        width: 100px;
+        height: 104px;
+    }
+
+    header .hero {
+        position: static;
+        width: 100%;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+
+    section.main aside,
+    section.how-to aside {
+        width: 100%;
+        float: none;
+        margin-right: 0;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+
+    section.how-to {
+        padding-bottom: 30px;
+    }
+
+    section.how-to blockquote {
+        position: static;
+        width: auto;
+        margin: 20px 15px 0;
+        right: 0;
+    }
+
+    /* Footer */
+    footer .content {
+        display: block;
+        margin-top: 10px;
+    }
+}
+
+
+
+
+
+
+
+
+
+@media screen and (min-width: 1200px) {
+
+    body {
+        background-color: #f4f4f4;
+        font-size: 18px;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: center;
+    }
+}
+
+
+
+
+
+@media screen and (min-width: 1200px) {
+
+    body {
+        font-size: 20px;
+    }
+}
+@media screen and (min-width: 1440px) {
+
+    body {
+        font-size: 22px;
+    }
+}
+
+@media screen and (max-width: 780px) {
+
+    body {
+        font-size: 24px;
+    }
+}
